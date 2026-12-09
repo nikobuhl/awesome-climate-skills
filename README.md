@@ -1,5 +1,5 @@
 # awesome-climate-skills
-Vetted AI agent skills for climate startups and companies, across every climate sector. Every skill cites its sources and shows when it was last checked.
+Curated AI agent skills for climate startups and companies, across every climate sector. Most skills cite their sources and show when they were last checked.
 
 **Last full review: 2026-12-09**
 
@@ -11,8 +11,8 @@ This list covers the cross-cutting functions every climate company needs (report
 
 This list is different in two ways:
 
-- **Sourced.** Every skill links to the regulation, standard or dataset it relies on, with the version it was built against.
-- **Dated.** Every skill shows when it was last checked.
+- **Sourced.** Most skills link to the regulation, standard or dataset it relies on, with the version it was built against.
+- **Dated.** Most skills show when it was last checked.
 
 All skills follow the open [Agent Skills](https://agentskills.io/specification) standard. They work in Claude, Codex, Cursor, Gemini CLI, GitHub Copilot and [other compatible agents](https://agentskills.io/clients).
 
@@ -28,7 +28,7 @@ npx skills add https://github.com/mohitagw15856/pm-claude-skills/tree/main/plugi
 
 Swap `claude-code` for your agent (`codex`, `cursor`, `opencode`, …). Drop `-y` to choose interactively. Skills install into the current project by default; add `-g` to install user-wide.
 
-### Restore the exact vetted set
+### Restore the exact curated set
 
 This repo ships a [`skills-lock.json`](skills-lock.json) that pins every skill to the commit it was reviewed at. Clone and restore the whole set in one command:
 
@@ -38,7 +38,7 @@ cd awesome-climate-skills
 npx skills install -a claude-code -y
 ```
 
-That restores the nine Skills-CLI-installable skills at the exact commits checked on 2026-12-09. The generated `.claude/skills/` and `.agents/skills/` folders are git-ignored; the lockfile is the source of truth. The two Heft skills install via their marketplace (see [Earth observation & nature](#earth-observation--nature)).
+That restores the eight Skills-CLI-installable skills at the exact commits checked on 2026-12-09. The generated `.claude/skills/` and `.agents/skills/` folders are git-ignored; the lockfile is the source of truth. The two Heft skills install via their marketplace (see [Earth observation & nature](#earth-observation--nature)).
 
 ### Manual install
 
@@ -79,6 +79,45 @@ Or via Claude's plugin UI:
 - Author: Mohit Aggarwal
 - License: MIT — see [LICENSE](https://github.com/mohitagw15856/pm-claude-skills/blob/main/LICENSE)
 
+## Climate science & agri data
+
+From [**awesome-rosetta-skills**](https://github.com/xjtulyc/awesome-rosetta-skills) by the awesome-rosetta-skills contributors (MIT).
+
+| Skill | What it does | Checked |
+|---|---|---|
+| `climate-trends` | Mann-Kendall trend tests, Sen's slope, ETCCDI climate extreme indices (RX1day, R10mm, TX90p), and IPCC AR6-style figures from ERA5, CMIP6, or station data. | 2026-12-09 |
+
+**Install**
+
+```bash
+npx skills add https://github.com/xjtulyc/awesome-rosetta-skills --skill climate-trends -a claude-code -y
+```
+
+- Source: <https://github.com/xjtulyc/awesome-rosetta-skills>
+- Author: awesome-rosetta-skills contributors
+- License: MIT — see [LICENSE](https://github.com/xjtulyc/awesome-rosetta-skills/blob/main/LICENSE)
+
+## Earth observation & nature
+
+From [**Heft Agent Commons**](https://heft.earth/shared-skills/) by **Heft** (MIT). Built for teams looking after land and sea; also useful for nature-based climate projects and MRV.
+
+| Skill | What it does | Checked |
+|---|---|---|
+| `sentinel-2-time-series` | Builds a clean per-pixel Sentinel-2 time series for a coastal or wetland site, removes cloud and haze, and flags months outside the seasonal norm. | 2026-12-09 |
+| `commons` | Methods and data guides for Earth Engine, Sentinel-2, coastlines and habitats, river flow, boundaries, beach briefs, and funding feeds. | 2026-12-09 |
+
+**Install** (Heft publishes a Claude marketplace; the `skills` CLI has no index for these yet)
+
+```
+/plugin marketplace add https://heft.earth/claude/marketplace.json
+/plugin install sentinel-2-time-series@heft
+/plugin install commons@heft
+```
+
+- Source: <https://heft.earth/shared-skills/> · marketplace: <https://heft.earth/claude/marketplace.json>
+- Author: Heft (hello@heft.earth)
+- License: MIT
+
 ## Sustainable finance
 
 From the [`sustainable-finance-plugin`](https://github.com/marlonliu-sg/sustainable-finance-plugin) by **Marlon Zhang** (NUS MSc Sustainable and Green Finance).
@@ -108,59 +147,20 @@ cp -r sustainable-finance-plugin/skills/{net-zero-pathway,sfdr-pai,tcfd-issb-dis
 - Author: Marlon Zhang
 - License: **none** — no license file in the repository at the time of review. This one is not open source; confirm terms with the author before using or redistributing it.
 
-## Earth observation & nature
-
-From [**Heft Agent Commons**](https://heft.earth/shared-skills/) by **Heft** (MIT). Built for teams looking after land and sea; also useful for nature-based climate projects and MRV.
-
-| Skill | What it does | Checked |
-|---|---|---|
-| `sentinel-2-time-series` | Builds a clean per-pixel Sentinel-2 time series for a coastal or wetland site, removes cloud and haze, and flags months outside the seasonal norm. | 2026-12-09 |
-| `commons` | Methods and data guides for Earth Engine, Sentinel-2, coastlines and habitats, river flow, boundaries, beach briefs, and funding feeds. | 2026-12-09 |
-
-**Install** (Heft publishes a Claude marketplace; the `skills` CLI has no index for these yet)
-
-```
-/plugin marketplace add https://heft.earth/claude/marketplace.json
-/plugin install sentinel-2-time-series@heft
-/plugin install commons@heft
-```
-
-- Source: <https://heft.earth/shared-skills/> · marketplace: <https://heft.earth/claude/marketplace.json>
-- Author: Heft (hello@heft.earth)
-- License: MIT
-
-## Climate science & agri data
-
-From [**awesome-rosetta-skills**](https://github.com/xjtulyc/awesome-rosetta-skills) by the awesome-rosetta-skills contributors (MIT).
-
-| Skill | What it does | Checked |
-|---|---|---|
-| `climate-trends` | Mann-Kendall trend tests, Sen's slope, ETCCDI climate extreme indices (RX1day, R10mm, TX90p), and IPCC AR6-style figures from ERA5, CMIP6, or station data. | 2026-12-09 |
-
-**Install**
-
-```bash
-npx skills add https://github.com/xjtulyc/awesome-rosetta-skills --skill climate-trends -a claude-code -y
-```
-
-- Source: <https://github.com/xjtulyc/awesome-rosetta-skills>
-- Author: awesome-rosetta-skills contributors
-- License: MIT — see [LICENSE](https://github.com/xjtulyc/awesome-rosetta-skills/blob/main/LICENSE)
-
 ## Honourable mentions
 
 Also checked on 2026-12-09 and worth a look:
 
 | Skill | What it does | Source |
 |---|---|---|
-| `faostat-climate` | Agrifood climate assessments from UN FAOSTAT data. | [FAOSTAT Skills](https://github.com/berba-q/faostat-skills) by Griffiths Obli-Laryea (MIT) |
-| `mangrove-storm-recovery` | Measures mangrove loss and recovery after a cyclone from 10 m satellite data. | [Heft](https://heft.earth/shared-skills/) (MIT) |
-| `funding-map` | Maps and maintains funding routes for a conservation place. | [Heft](https://heft.earth/shared-skills/) (MIT) |
+| `air-quality-openaq` | Air-quality data analysis via OpenAQ. | [awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills) (MIT) |
 | `conservation-radar` | Watches new science, policy, and news for one place and writes a cited digest. | [Heft](https://heft.earth/shared-skills/) (MIT) |
 | `era5-climate` | ERA5 reanalysis access and processing workflows. | [awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills) (MIT) |
-| `air-quality-openaq` | Air-quality data analysis via OpenAQ. | [awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills) (MIT) |
-| `satellite-imagery` | Satellite imagery analysis workflows. | [awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills) (MIT) |
+| `faostat-climate` | Agrifood climate assessments from UN FAOSTAT data. | [FAOSTAT Skills](https://github.com/berba-q/faostat-skills) by Griffiths Obli-Laryea (MIT) |
+| `funding-map` | Maps and maintains funding routes for a conservation place. | [Heft](https://heft.earth/shared-skills/) (MIT) |
+| `mangrove-storm-recovery` | Measures mangrove loss and recovery after a cyclone from 10 m satellite data. | [Heft](https://heft.earth/shared-skills/) (MIT) |
 | `regenag-roi-model` | Regenerative agriculture ROI modeling. | [Sustainability Skills Library](https://github.com/ppwa-io/sustainability-skills-library) by ppwa-io (MIT) — file is `regenag-roi-model-skill.md`; rename to `SKILL.md` to install |
+| `satellite-imagery` | Satellite imagery analysis workflows. | [awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills) (MIT) |
 | `sustainability-ai-news-scan` | Weekly AI × sustainability news scan. | [Sustainability Skills Library](https://github.com/ppwa-io/sustainability-skills-library) by ppwa-io (MIT) — file is `susty-ai-news-scan-SKILL.md`; rename to `SKILL.md` to install |
 
 Install the FAOSTAT climate skill:
@@ -187,7 +187,7 @@ Skills are instructions that can run code. Before installing one:
 
 ## Governance & conflicts of interest
 
-- The list has no paid placements and no sponsor ordering. Entries are sorted alphabetically within each category.
+- The list has no paid placements and no sponsor ordering. Sections and entries are sorted alphabetically.
 - A maintainer can't approve their own skill above 📋 Listed.
 - Decisions about inclusion are made in public issues.
 
@@ -197,7 +197,7 @@ Contributions are welcome, especially from practitioners:
 
 1. Check the skill solves a real climate task and isn't already listed.
 2. Build it to the [Agent Skills spec](https://agentskills.io/specification) or point to an existing, openly licensed skill.
-3. Add sources, `last_verified` and a test set in `tests/` where the skill is ours.
+3. Add sources and a `last_verified` date where the skill is ours.
 4. Open a PR titled `Add skill-name`.
 
 For external skills, include the source link, author, license and the date you checked it. Prefer linking upstream over copying.
@@ -205,16 +205,9 @@ For external skills, include the source link, author, license and the date you c
 ## FAQ
 
 <details>
-<summary><strong>Is this legal or compliance advice?</strong></summary>
-
-No. See the warning at the top.
-
-</details>
-
-<details>
 <summary><strong>Why so few skills?</strong></summary>
 
-On purpose. We would rather list 20 skills you can trust than 2,000 you can't. Sectors fill as vetted skills arrive, so an empty section means nothing has passed the bar yet.
+On purpose. We would rather list 20 skills you can trust than 2,000 you can't. Sectors fill as curated skills arrive, so an empty section means nothing has passed the bar yet.
 
 </details>
 
