@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "carbon-accounting-check": {
+      "commit": "6176b04673191fb40db0ac0100f530ffe6fe90e1",
+      "computedHash": "4f9b8158087dc215b51c4841e4707d71fe6ebf09c7d094ecfb6667a45340c18f",
+      "ref": "main",
+      "skillPath": "plugins/pm-climate/skills/carbon-accounting-check/SKILL.md",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceType": "github"
+    },
+    "climate-risk-assessment": {
+      "commit": "6176b04673191fb40db0ac0100f530ffe6fe90e1",
+      "computedHash": "88212f112da4b4f21deb5c0653ee5257ac1f0429766e16e64fb4c47ccd285abc",
+      "ref": "main",
+      "skillPath": "plugins/pm-climate/skills/climate-risk-assessment/SKILL.md",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceType": "github"
+    },
+    "climate-trends": {
+      "commit": "6cffda43d7cd6c07c563e2f2e24a88a615bcf003",
+      "computedHash": "9baa12c9689aef1dbe42166f3ca11b8f1be25f786e03c779003b979c231f1cab",
+      "skillPath": "skills/04-earth-science/climate-trends/SKILL.md",
+      "source": "xjtulyc/awesome-rosetta-skills",
+      "sourceType": "github"
+    },
+    "esg-disclosure-draft": {
+      "commit": "6176b04673191fb40db0ac0100f530ffe6fe90e1",
+      "computedHash": "19f52562714627c32ed56d3dfe6e5af7032d5728262a38a4f9907af2bd6928f7",
+      "ref": "main",
+      "skillPath": "plugins/pm-climate/skills/esg-disclosure-draft/SKILL.md",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceType": "github"
+    },
+    "faostat-climate": {
+      "commit": "932149326e682360b622912d49b2056fa35cc922",
+      "computedHash": "4314b6590a916fb0c7abd75035706392322a172e29253fe958c396e9ce103b5e",
+      "ref": "main",
+      "skillPath": "skills/climate/SKILL.md",
+      "source": "berba-q/faostat-skills",
+      "sourceType": "github"
+    },
+    "greenwashing-self-audit": {
+      "commit": "6176b04673191fb40db0ac0100f530ffe6fe90e1",
+      "computedHash": "f964d3690809a830c67dfc918140657066af533ccb680073f1134eacd8f6e5db",
+      "ref": "main",
+      "skillPath": "plugins/pm-climate/skills/greenwashing-self-audit/SKILL.md",
+      "source": "mohitagw15856/pm-claude-skills",
+      "sourceType": "github"
+    },
+    "net-zero-pathway": {
+      "commit": "0e0a7dd2aa588f8290cc44bb4018c1b3ddc33cc5",
+      "computedHash": "70361d779c39e6fdffda7df2786efc2717d35cd61738703b90163736966ec447",
+      "ref": "main",
+      "skillPath": "skills/net-zero-pathway/SKILL.md",
+      "source": "marlonliu-sg/sustainable-finance-plugin",
+      "sourceType": "github"
+    },
+    "sfdr-pai": {
+      "commit": "0e0a7dd2aa588f8290cc44bb4018c1b3ddc33cc5",
+      "computedHash": "4373b78ef30007d8e8f6ea6b06023981c733bdc61788d0e2864f5930593b1226",
+      "ref": "main",
+      "skillPath": "skills/sfdr-pai/SKILL.md",
+      "source": "marlonliu-sg/sustainable-finance-plugin",
+      "sourceType": "github"
+    },
+    "tcfd-issb-disclosure": {
+      "commit": "0e0a7dd2aa588f8290cc44bb4018c1b3ddc33cc5",
+      "computedHash": "923cb8d5b5bc4aca8f11f477a6bbb97c8b14a8175320cba1d1b521959f5e0d93",
+      "ref": "main",
+      "skillPath": "skills/tcfd-issb-disclosure/SKILL.md",
+      "source": "marlonliu-sg/sustainable-finance-plugin",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
