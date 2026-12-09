@@ -31,14 +31,6 @@
       "source": "mohitagw15856/pm-claude-skills",
       "sourceType": "github"
     },
-    "faostat-climate": {
-      "commit": "932149326e682360b622912d49b2056fa35cc922",
-      "computedHash": "4314b6590a916fb0c7abd75035706392322a172e29253fe958c396e9ce103b5e",
-      "ref": "main",
-      "skillPath": "skills/climate/SKILL.md",
-      "source": "berba-q/faostat-skills",
-      "sourceType": "github"
-    },
     "greenwashing-self-audit": {
       "commit": "6176b04673191fb40db0ac0100f530ffe6fe90e1",
       "computedHash": "f964d3690809a830c67dfc918140657066af533ccb680073f1134eacd8f6e5db",
