@@ -118,6 +118,22 @@ From [**Heft Agent Commons**](https://heft.earth/shared-skills/) by **Heft** (MI
 - Author: Heft (hello@heft.earth)
 - License: MIT
 
+## Funding & grants
+
+Maintained in this repo by **Nikolaj** (MIT). Listed tier only: maintainers can't approve their own skills higher.
+
+| Skill | What it does | Checked |
+|---|---|---|
+| [`find-eu-climate-grants`](skills/find-eu-climate-grants) | Finds, verifies and ranks open EU climate funding (EIC, Horizon Europe, LIFE, Innovation Fund, EIB, national schemes) for a named applicant, with winners as leads. | 2026-12-11 (EIC only; other sources unverified) |
+| [`find-uk-climate-grants`](skills/find-uk-climate-grants) | Finds, verifies and ranks open UK climate and net zero funding (Innovate UK, UKRI, DESNZ, Defra, Ofgem, regional, foundations) for a named applicant, with winners as leads. | 2026-12-11 |
+
+**Install** (copy the skill folder)
+
+```bash
+cp -r skills/find-uk-climate-grants ~/.claude/skills/
+cp -r skills/find-eu-climate-grants ~/.claude/skills/
+```
+
 ## Sustainable finance
 
 From the [`sustainable-finance-plugin`](https://github.com/marlonliu-sg/sustainable-finance-plugin) by **Marlon Zhang** (NUS MSc Sustainable and Green Finance).
