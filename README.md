@@ -118,6 +118,24 @@ From [**Heft Agent Commons**](https://heft.earth/shared-skills/) by **Heft** (MI
 - Author: Heft (hello@heft.earth)
 - License: MIT
 
+## Funding & grants
+
+The skill answers from a dated dataset of UK climate funding calls and past Innovate UK winners, and it cites the official funder page for each call.
+
+| Skill | What it does | Checked |
+|---|---|---|
+| `uk-climate-grant-finder` | Lists open UK climate funding calls (Innovate UK, UKRI, and woodland and farming grants) with deadlines, amounts, who can lead and the official link, and lists past-year Innovate UK winners. Answers only from the published dataset. It is research support and does not decide eligibility. | 2026-12-13 |
+
+**Install**
+
+```bash
+npx skills add https://github.com/nikobuhl/awesome-climate-skills --skill uk-climate-grant-finder -a claude-code -y
+```
+
+- Source: [`skills/uk-climate-grant-finder/SKILL.md`](skills/uk-climate-grant-finder/SKILL.md). The data comes from the grant finder site named in that file, which shows its own last-checked date.
+- Author: the maintainer of this list
+- License: to be confirmed by the maintainer
+
 ## Sustainable finance
 
 From the [`sustainable-finance-plugin`](https://github.com/marlonliu-sg/sustainable-finance-plugin) by **Marlon Zhang** (NUS MSc Sustainable and Green Finance).
